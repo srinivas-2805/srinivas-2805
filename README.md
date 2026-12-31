@@ -1,6 +1,6 @@
 
-<h1 align="center">Hi 👋, I'm Srinivas Rao</h1>
-<h3 align="center">Java Backend Developer | B.Tech CSE '27</h3>
+<h1 align="center">Hi 👋, I'm Srinivasa Rao</h1>
+<h3 align="center">Java Backend Developer | Full Stack Developer | B.Tech CSE '27</h3>
 
 <p align="center">
   Building practical applications with Java, Spring Boot and modern technologies.
