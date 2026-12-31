@@ -1,113 +1,120 @@
 
-<h1 align="center">Hi 👋, I'm Srinivasa Rao</h1>
+# Hi there, I'm Srinivasa Rao 👋
 
-<h3 align="center">Java Backend Developer | Software Engineer</h3>
+### Java Backend Developer | Software Engineer
 
-<p align="center">
-  Building practical applications with Java, Spring Boot and modern technologies.
-</p>
+🎓 B.Tech in Computer Science and Engineering at RGUKT Basar (2027).
 
-<p align="center">
-  <a href="https://zapfolio.in/srinivas_28_04-ob">Portfolio</a> •
-  <a href="https://github.com/srinivas-2805">GitHub</a>
-</p>
+I'm a software developer interested in building practical applications using Java, Spring Boot, React, and modern technologies.
+
+- 💻 Interested in Backend and Full Stack Development.
+- 🚀 Building real-world applications and REST APIs.
+- 📚 Practicing Data Structures and Algorithms.
+- 🤖 Exploring AI/ML and Generative AI applications.
+- 🤝 Interested in collaborating on meaningful software projects.
 
 ---
 
-### 👨‍💻 About Me
+### 🛠️ Technical Skills
 
-- 🎓 B.Tech Computer Science student at RGUKT Basar (2027).
-- 💻 Focused on Java, Spring Boot and Backend Development.
-- 🌱 Currently improving my skills in REST APIs, SQL and system design.
-- 🤖 Exploring AI/ML and Generative AI.
-- 🚀 Interested in building useful, real-world software applications.
+**Programming Languages**
+- Java, Python, C, C++, JavaScript, SQL
 
+**Frontend**
+- React.js, HTML5, CSS3, Vite
 
-<h3 align="left">🛠️ Tech Stack</h3>
+**Backend**
+- Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, FastAPI
 
-<h4>Languages</h4>
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45"/>
-</p>
+**Database**
+- MySQL, PostgreSQL
 
-<h4>Backend & Frameworks</h4>
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="45" height="45"/>
-</p>
+**Tools**
+- Git, GitHub, Postman, IntelliJ IDEA, VS Code, Docker
 
-<h4>Frontend</h4>
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="45" height="45"/>
-</p>
-
-<h4>Databases & Tools</h4>
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="45" height="45"/>
-</p>
-
+---
 
 ### 🚀 Featured Projects
 
-**1. AdaptIQ**
+#### 1. AdaptIQ – AI-Powered Interview Assessment Platform
 
-AI-powered adaptive interview assessment platform.
+An AI-powered platform designed to help candidates prepare for interviews through adaptive questions, resume-based assessments, and personalized feedback.
 
-Tech: Java, Spring Boot, FastAPI, React, MySQL
+**Tech Stack:** React.js, Spring Boot, Python FastAPI, MySQL
 
 [View Repository](https://github.com/srinivas-2805/AdaptIQ)
 
-**2. Campus Complaint Management System**
+#### 2. Campus Complaint Management System
 
-A web application to manage and track campus complaints.
+A web-based application that allows students to raise and track campus complaints while administrators manage complaint resolution.
 
-Tech: Spring Boot, React, MySQL
+**Tech Stack:** React.js, Spring Boot, MySQL
 
 [View Repository](https://github.com/srinivas-2805/Campus-Complaint-Management-System)
 
-**3. Orakris ERP**
+#### 3. Annadaan – Food Donation Platform
 
-Enterprise resource planning application development.
+A platform connecting food donors with NGOs to reduce food waste and support people in need.
 
-Tech: Spring Boot, React, PostgreSQL
+**Tech Stack:** React.js, Spring Boot, MySQL, Cloudinary
+
+[View Repository](https://github.com/vsk2004/Annadaan)
+
+#### 4. Orakris ERP
+
+Worked on ERP application development, contributing to application features and backend development.
+
+**Tech Stack:** React.js, Spring Boot, PostgreSQL
 
 [View Repository](https://github.com/srinivas-2805/Orakris)
 
-### 📊 GitHub Statistics
+---
+
+### 🎓 Education
+
+**B.Tech – Computer Science and Engineering**
+
+Rajiv Gandhi University of Knowledge Technologies (RGUKT), Basar
+
+Expected Graduation: 2027
+
+CGPA: 8.48
+
+**Pre-University Course (PUC)**
+
+RGUKT Basar | CGPA: 9.25
+
+**SSC**
+
+Telangana Grammar School, Kalluru | CGPA: 10.0
+
+---
+
+### 💼 Experience
+
+**Orakris – ERP Product Development**
+
+- Worked on ERP application development for 45 days.
+- Gained practical exposure to Spring Boot, React, and PostgreSQL.
+
+---
+
+### 🌱 Currently Learning
+
+- Advanced Java and Spring Boot
+- Data Structures and Algorithms
+- Backend Development and System Design
+- AI/ML and Generative AI
+
+---
+
+### 📫 Connect With Me
+
+- GitHub: [srinivas-2805](https://github.com/srinivas-2805)
+- Portfolio: [My Portfolio](https://zapfolio.in/srinivas_28_04-ob)
+
+---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=srinivas-2805&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srinivas-2805&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=srinivas-2805&theme=tokyonight&hide_border=true" />
-</p>
-
-### 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/srinivas-2805">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://zapfolio.in/srinivas_28_04-ob">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge" />
-  </a>
-</p>
-
-<p align="center">
-  <i>Always learning. Always building. Always improving.</i>
+  <i>Always learning, building and improving. 🚀</i>
 </p>
