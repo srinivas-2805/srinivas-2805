@@ -103,7 +103,7 @@ Telangana Grammar School, Kalluru | CGPA: 10.0
 ### 📫 Connect With Me
 
 - GitHub: [srinivas-2805](https://github.com/srinivas-2805)
-- Portfolio: [My Portfolio](https://zapfolio.in/srinivas_28_04-ob)
+- Portfolio: [My Portfolio](https://srinivasarao-two.vercel.app/)
 
 ---
 
