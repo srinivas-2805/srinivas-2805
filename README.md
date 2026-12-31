@@ -1,6 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Srinivasa Rao</h1>
-<h3 align="center">Java Backend Developer | Full Stack Developer | B.Tech CSE '27</h3>
+
+<h3 align="center">Java Backend Developer | Software Engineer</h3>
 
 <p align="center">
   Building practical applications with Java, Spring Boot and modern technologies.
@@ -16,11 +17,10 @@
 ### 👨‍💻 About Me
 
 - 🎓 B.Tech Computer Science student at RGUKT Basar (2027).
-- 💻 Interested in Backend Development and Software Engineering.
-- 🌱 Currently working with Java and Spring Boot.
-- 🔍 Interested in building scalable REST APIs and database-driven applications.
-- 🤖 Exploring AI/ML and Generative AI applications.
-- ⚡ I enjoy solving problems and learning by building projects.
+- 💻 Focused on Java, Spring Boot and Backend Development.
+- 🌱 Currently improving my skills in REST APIs, SQL and system design.
+- 🤖 Exploring AI/ML and Generative AI.
+- 🚀 Interested in building useful, real-world software applications.
 
 ### 🛠️ Tech Stack
 
@@ -33,7 +33,7 @@
 **Backend & Frameworks**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,fastapi,nodejs" />
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,fastapi" />
 </p>
 
 **Frontend**
@@ -50,11 +50,29 @@
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---|---|---|
-| [AdaptIQ](https://github.com/srinivas-2805/AdaptIQ) | AI-powered adaptive interview assessment platform | Java, Spring Boot, FastAPI, React |
-| [Campus Complaint Management System](https://github.com/srinivas-2805/Campus-Complaint-Management-System) | Web application for managing campus complaints | Spring Boot, React |
-| [Orakris ERP](https://github.com/srinivas-2805/Orakris) | ERP application development experience | Spring Boot, React, PostgreSQL |
+**1. AdaptIQ**
+
+AI-powered adaptive interview assessment platform.
+
+Tech: Java, Spring Boot, FastAPI, React, MySQL
+
+[View Repository](https://github.com/srinivas-2805/AdaptIQ)
+
+**2. Campus Complaint Management System**
+
+A web application to manage and track campus complaints.
+
+Tech: Spring Boot, React, MySQL
+
+[View Repository](https://github.com/srinivas-2805/Campus-Complaint-Management-System)
+
+**3. Orakris ERP**
+
+Enterprise resource planning application development.
+
+Tech: Spring Boot, React, PostgreSQL
+
+[View Repository](https://github.com/srinivas-2805/Orakris)
 
 ### 📊 GitHub Statistics
 
