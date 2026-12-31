@@ -18,7 +18,7 @@ I'm a software developer interested in building practical applications using Jav
 ### 🛠️ Technical Skills
 
 **Programming Languages**
-- Java, Python, C, C++, JavaScript, SQL
+- Java, Python,JavaScript, SQL
 
 **Frontend**
 - React.js, HTML5, CSS3, Vite
