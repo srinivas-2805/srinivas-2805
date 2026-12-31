@@ -52,15 +52,7 @@ A web-based application that allows students to raise and track campus complaint
 
 [View Repository](https://github.com/srinivas-2805/Campus-Complaint-Management-System)
 
-#### 3. Annadaan – Food Donation Platform
-
-A platform connecting food donors with NGOs to reduce food waste and support people in need.
-
-**Tech Stack:** React.js, Spring Boot, MySQL, Cloudinary
-
-[View Repository](https://github.com/vsk2004/Annadaan)
-
-#### 4. Orakris ERP
+#### 3. Orakris ERP
 
 Worked on ERP application development, contributing to application features and backend development.
 
